@@ -1,0 +1,1 @@
+Deveb Önyüz İskeleti'ne hoş geldiniz. Şu an gelişme aşamasındayız ve sıkı bir kap örgüsüyle karşınızdayız. Ayrıntılı bilgiler yakında.
