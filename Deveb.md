@@ -1,1 +1,0 @@
-# Deveb Önyüz İskeleti'ne Hoş Geldiniz.
