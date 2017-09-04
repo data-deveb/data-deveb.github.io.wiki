@@ -4,4 +4,4 @@ deveb.ilkel.s?.css > Her türlü denemeler yapılarak kararlı hale getirmek iç
 
 deveb.sonel.s?.css > Kararlı hale getirilmiş çalışmaların bulunduğu sonel sürümdür.
 
-deveb.final.s?.css > Sonel sürümünün İngilizce diliyle hazırlanmış sürümüdür.
+deveb.final.v?.css > Sonel sürümünün İngilizce diliyle hazırlanmış sürümüdür.
