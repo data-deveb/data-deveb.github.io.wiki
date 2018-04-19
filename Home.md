@@ -3,10 +3,8 @@
 Deveb, ağ tasarımcıları için geliştirilen önyüz çatısıdır. Birçok yeni yöntem ve
 kolaylığı bünyesinde barındırır. Deveb belletisinin içeriğine gözatın.
 
-* Deveb kurulumu
-
-* Basit
-* Hızlı
-* Uyarlamalı
-* Elverişli
-* Hafif
+* Tanıtım
+* Kurulum
+* Özellikler
+* Takım
+* Diğer
