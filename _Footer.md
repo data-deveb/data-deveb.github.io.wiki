@@ -1,1 +1,1 @@
-[https://data-deveb.github.io](https://data-deveb.github.io)
+Resmi Ağ Sayfası: [https://data-deveb.github.io](https://data-deveb.github.io)
